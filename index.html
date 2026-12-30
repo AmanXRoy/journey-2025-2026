@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>The Floating Chronicle — Dec 2025 to Dec 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="intro-overlay" class="intro-overlay" aria-live="polite">
+      <div class="intro-stars"></div>
+      <div class="intro-content">
+        <div class="intro-sigil" aria-hidden="true">
+          <div class="sigil-ring outer"></div>
+          <div class="sigil-ring inner"></div>
+          <div class="sigil-core">✦</div>
+        </div>
+        <span class="intro-eyebrow">Dec 2025 — Dec 2026</span>
+        <h2 class="intro-title">You are about to witness a mystical journey</h2>
+        <p class="intro-sub">Awakening the pages of a year written in starlight…</p>
+        <div class="intro-loader">
+          <span class="intro-loader-bar"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div class="hud">
+      <header class="hud-header">
+        <div class="header-top-row">
+          <div class="title-badge">
+            <span class="eyebrow">Dec 2025 — Dec 2026</span>
+            <h1>Chronicle of a Mystical Meeting</h1>
+          </div>
+          <button
+            id="btn-mute-subtle"
+            class="subtle-mute-btn"
+            type="button"
+            title="Mute / Unmute Music &amp; Sounds"
+            aria-label="Toggle Sound"
+          >
+            ♪
+          </button>
+        </div>
+        <p class="subtitle" id="spread-status">Closed · Click the book or Open Book to begin</p>
+      </header>
+
+      <div class="hud-bottom-stack">
+        <button id="btn-secret-letter" class="secret-letter-pill" type="button" hidden>
+          <span class="pill-spark">✦</span>
+          <span>Open When… (A Secret Letter for DS)</span>
+        </button>
+
+        <footer class="hud-controls">
+          <button id="btn-toggle-open" class="ctrl-btn primary" type="button">
+            <span class="btn-icon">📖</span>
+            <span class="btn-label">Open Book</span>
+          </button>
+          <button id="btn-prev-page" class="ctrl-btn" type="button" title="Previous Page">
+            <span class="btn-icon">←</span>
+            <span class="btn-label">Prev Page</span>
+          </button>
+          <button id="btn-next-page" class="ctrl-btn" type="button" title="Next Page">
+            <span class="btn-label">Next Page</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </footer>
+      </div>
+    </div>
+
+    <div id="quiz-modal" class="letter-modal" hidden role="dialog" aria-modal="true" aria-labelledby="quiz-question">
+      <div class="letter-card quiz-card">
+        <button id="btn-close-quiz" class="letter-close" type="button" aria-label="Close quiz">✕</button>
+        <div class="letter-seal">✦</div>
+        <span class="letter-eyebrow">Remember When…? · Unlock Chapter</span>
+        <h2 id="quiz-question" class="letter-title quiz-question"></h2>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p id="quiz-hint" class="quiz-hint" hidden></p>
+      </div>
+    </div>
+
+    <div id="secret-letter-modal" class="letter-modal" hidden role="dialog" aria-modal="true" aria-labelledby="letter-title">
+      <div class="letter-card">
+        <button id="btn-close-letter" class="letter-close" type="button" aria-label="Close letter">✕</button>
+        <div class="letter-seal">D · S</div>
+        <span class="letter-eyebrow">Final Page · New Year’s Eve 2026</span>
+        <h2 id="letter-title" class="letter-title">Happy New Year, DS</h2>
+        <div class="letter-body">
+          <p>Dear DS,</p>
+          <p>
+            You made it through all thirteen chapters of our first orbit—from a quiet little Secret Santa
+            lamp in December 2025 to the winter stars of tonight.
+          </p>
+          <p>
+            As 2026 closes and 2027 begins, I wish you a year filled with effortless laughter, warm chai,
+            peaceful mornings, and every dream your Sagittarius heart quietly chases. Whenever a day feels
+            heavy, remember: under these very same stars, I’m always walking beside you.
+          </p>
+          <p>
+            P.S. Also hoping in this new year you get even prettier—and your things get a little thicker too 🍑❤️
+          </p>
+          <p class="letter-signoff">Happy New Year 2027 — always written in starlight, ✦</p>
+        </div>
+
+        <div class="letter-actions">
+          <button id="btn-download-keepsake" class="letter-action-btn primary" type="button">
+            <span>✦ Save Keepsake Card</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
